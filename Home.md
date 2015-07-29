@@ -7,8 +7,8 @@ More advanced user can use caRpools to create their own reports or data analysis
 
 ***
 
-You are encouraged to not only use caRpools, but also actively modify and extend it to your needs. Please fork caRpools or just let me know in case you are interested in the further development.
+You are **encouraged** to not only use caRpools, but also **actively modify and extend it to your needs**. Please fork caRpools or just let me know in case you are interested in the further development.
 
 ***
 
-CaRpools is designed as an open-source community project, so that everyone is invited to share ideas, modify or extend caRpools to their needs.
+**CaRpools is designed as an open-source community project, so that everyone is invited to share ideas, modify or extend caRpools to their needs.**
